@@ -33,7 +33,7 @@
 							</a>
 							<ul class="nav nav-pills flex-column gap-1" id="listaMenu">
 								<li class="nav-item">
-									<a class="nav-link active d-flex align-items-center gap-2" href="#">
+									<a class="nav-link active d-flex align-items-center gap-2" href="inicio_principal">
 										<i class="bi bi-house-door"></i> &nbsp Inicio
 									</a>
 								</li>
@@ -45,9 +45,16 @@
 									</a>
 									<div class="collapse" id="subUsuarios" data-bs-parent="#listaMenu">
 										<ul class="nav flex-column ms-4 small">
-											<li><a class="nav-link text-white-50" href="usuarios.php">Usuarios</a></li>
-											<li><a class="nav-link text-white-50" href="rol.php">Roles</a></li>
+											<li><a class="nav-link text-white-50" href="rutinas.php">Rutinas</a></li>
 											<li><a class="nav-link text-white-50" href="areas.php">Areas</a></li>
+											<li><a class="nav-link text-white-50" href="ejercicios.php">Ejercicios</a></li>
+											<li><a class="nav-link text-white-50" href="musculos.php">Músculos</a></li>
+											<li><a class="nav-link text-white-50" href="partedelcuerpo.php">Partes del Cuerpo</a></li>
+											<li><a class="nav-link text-white-50" href="dependencias.php">Dependencias</a></li>
+											<li><a class="nav-link text-white-50" href="jornadas.php">Jornadas</a></li>
+											<li><a class="nav-link text-white-50" href="tiposdedocumento.php">Tipos de Documento</a></li>
+											<li><a class="nav-link text-white-50" href="especialidades.php">Especialidades</a></li>
+											<li><a class="nav-link text-white-50" href="maquinas.php">Máquinas</a></li>
 										</ul>
 									</div>
 								</li>
@@ -85,6 +92,8 @@
 								<button type="button" id="opSalir2" name="opSalir2" title="opcion salir" class="btn btn-primary w-100 text-start">
 									<i class="bi bi-box-arrow-right"></i> &nbsp Salir
 								</button>
+
+								<!--<script src="../js/salir.js"></script> !-->
 							</div>
 						</div>
 					</aside>

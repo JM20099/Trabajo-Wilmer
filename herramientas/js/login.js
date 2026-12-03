@@ -1,12 +1,11 @@
 $ (document).ready(function() {          // codigo inicial para inicializar el script cuando el documento este listo
     //alert('JE JE JE JE JE...... COMO TAS....!!!!!!');      // Crear una alerta
 
-	function esCorreo(texto) {
-		const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-		return regex.test(texto.trim());
-		}
 
-	
+	 $(document).on("contextmenu", function(e) {
+        e.preventDefault();
+    });
+
 
     $("#entrarBtn").click(function() 
 	{        // entrarBtn es el id o name del boton de login
